@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Worksheet>
+<Version major="2026" minor="0" />
+<Label-Scheme value="2" prefix="" />
+<View-Properties presentation="false" autoexpanding_sections="true" UserProfileName="Maple Default Profile" NumericFormat-ApplyInteger="true" NumericFormat-ApplyRational="true" NumericFormat-ApplyExponent="false" editable="true">
+<Hide name="Group Range" />
+</View-Properties>
+<MapleNet-Properties prettyprint="3" compactdisplay="false" preplot="" helpbrowser="standard" echo="1" scientificx="true" unitattributes="&quot;fontweight&quot; = &quot;bold&quot;" writeScrollableTableTypesetting="true" imaginaryunit="I" longdelim="true" elisiontermsthreshold="10000" elisiondigitsbefore="100" plotdevice="inline" elisiontermsbefore="100" historytimestamp="false" indentamount="4" plotoutput="terminal" screenpixelheight="2160" rtablesize="[10, 10]" useclientjvm="true" format="worksheet" labelwidth="20" postplot="" typesetting="extended" elisiondigitsthreshold="10000" ansilprint="false" labelling="true" verboseproc="1" latexwidth="8.0" warnlevel="3" displayprecision="-1" elisiondigitsafter="100" errorbreak="0" plotoptions="" plotdriver="opengl" quiet="false" elisiontermsafter="100" screenwidth="79" ansi="false" ansicolor="[]" showassumed="1" trailingsemicolon="true" errorcursor="false" screenheight="25" prompt="J &gt; " ShowLabels="true" />
+<Styles>
+<Font name="Heading 1" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Warning" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="2D Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Heading 4" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Line Printed Output" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Heading 2" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="16" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Maple Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="2D Inert Output" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[144,144,144]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Heading 3" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="14" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Diagnostic" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[40,120,40]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Ordered List 1" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Maple Input" background="[255,255,255]" bold="true" executable="true" family="Courier New" foreground="[120,0,14]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Text Output" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Ordered List 2" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Ordered List 3" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Ordered List 4" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Ordered List 5" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Annotation Title" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Header and Footer" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="10" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="HyperlinkError" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="true" strikethrough="false" placeholder="false" />
+<Font name="Atomic Variable" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[175,0,175]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="HyperlinkWarning" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="true" strikethrough="false" placeholder="false" />
+<Font name="Dictionary Hyperlink" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[147,0,15]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" strikethrough="false" placeholder="false" />
+<Font name="2D Math" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Bullet Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Maple Plot" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Annotation Text" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="List Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Dash Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="2D Input" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Error" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Title" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Text" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Normal" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Caption Reference" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Code" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Maple Input Placeholder" background="[255,255,255]" bold="true" executable="true" family="Courier New" foreground="[200,0,200]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="true" />
+<Font name="Equation Label" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Author" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Font name="Hyperlink" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,128,128]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" strikethrough="false" placeholder="false" />
+<Font name="Caption Text" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false" />
+<Layout name="Heading 1" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="4" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Warning" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Heading 4" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Line Printed Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="any" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Heading 2" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="2" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Maple Output" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.3" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Heading 3" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Diagnostic" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="any" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Ordered List 1" alignment="left" bullet="numeric" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix="." />
+<Layout name="Text Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="newline" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Ordered List 2" alignment="left" bullet="alphabetic" firstindent="0" leftmargin="36" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix="." />
+<Layout name="Ordered List 3" alignment="left" bullet="roman" firstindent="0" leftmargin="72" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix="." />
+<Layout name="Ordered List 4" alignment="left" bullet="ALPHABETIC" firstindent="0" leftmargin="108" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix="." />
+<Layout name="Ordered List 5" alignment="left" bullet="ROMAN" firstindent="0" leftmargin="144" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix="." />
+<Layout name="Annotation Title" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="12" spacebelow="12" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="HyperlinkError" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="HyperlinkWarning" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Bullet Item" alignment="left" bullet="dot" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Maple Plot" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="List Item" alignment="left" bullet="indent" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Dash Item" alignment="left" bullet="dash" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Error" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Title" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="12" spacebelow="12" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Normal" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Layout name="Author" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="8" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix="" />
+<Pencil-style name="Pencil 1" pen-color="[0,0,0]" pen-height="1.0" pen-width="1.0" pen-opacity="1.0" />
+<Pencil-style name="Pencil 2" pen-color="[0,0,255]" pen-height="1.0" pen-width="1.0" pen-opacity="1.0" />
+<Pencil-style name="Pencil 3" pen-color="[0,0,0]" pen-height="3.0" pen-width="3.0" pen-opacity="1.0" />
+<Pencil-style name="Pencil 4" pen-color="[0,0,255]" pen-height="3.0" pen-width="3.0" pen-opacity="1.0" />
+<Pencil-style name="Pencil 5" pen-color="[255,0,0]" pen-height="5.0" pen-width="5.0" pen-opacity="1.0" />
+<Highlighter-style name="Highlighter 5" pen-color="[255,255,0]" pen-height="48.0" pen-width="48.0" pen-opacity="0.8" />
+<Highlighter-style name="Highlighter 3" pen-color="[51,255,0]" pen-height="24.0" pen-width="24.0" pen-opacity="0.8" />
+<Highlighter-style name="Highlighter 4" pen-color="[0,255,255]" pen-height="32.0" pen-width="32.0" pen-opacity="0.8" />
+<Highlighter-style name="Highlighter 1" pen-color="[255,153,255]" pen-height="12.0" pen-width="8.0" pen-opacity="0.8" />
+<Highlighter-style name="Highlighter 2" pen-color="[255,204,0]" pen-height="14.0" pen-width="14.0" pen-opacity="0.8" />
+</Styles>
+<Text-field style="Heading 1" layout="Heading 1">Worksheet 3: evolution-system reduction at p = 2</Text-field><Text-field style="Text" layout="Normal">Companion to manuscript 27a. Evaluate each input group in order. Comments labelled INPUT identify the data to change for a different case. At every ordinary verification, stop here if the residual is not zero; inspect the inputs before continuing. These are instructions to the reader, not automatic stopping commands.</Text-field><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">restart;</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># Paper 27a: Algorithm 1 and Appendix B (ordinary Cartan forms).
+# Evaluate one statement at a time; inspect each displayed check.
+# If a required check is nonzero, stop manually and correct the input.
+# HorizontalHomotopy here is the total horizontal homotopy of Appendix B;
+# the affine quotient homotopy in Appendix C.2 is a separate construction.
+with(DifferentialGeometry):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">with(JetCalculus):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># Checkpoints return residuals without stopping worksheet evaluation.
+# This helper returns zero or the simplified nonzero coefficient residuals.
+# It never interrupts execution automatically.
+CheckZero:=proc(expr)
+   local r;
+   r:=evalDG(expr);
+   if type(r, specfunc(anything, _DG)) then
+      r:=map(simplify,DifferentialGeometry:-Tools:-DGinfo(r,"CoefficientSet"));
+   else r:={simplify(r)}; end if;
+   if andmap(z -&gt; evalb(z=0),r) then return 0; end if;
+   return r;
+end proc:</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># INPUT 1: number of dependent variables/evolution equations.
+m:=1;</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># INPUT 2: internal degree p (0 = conservation law, 1 = variational 1-form,
+# 2 = variational 2-form).
+p:=2;</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># INPUT 3: jet order; choose it above every derivative order encountered.
+K:=8;</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># INPUT 4: ordered independent variables; the evolution variable is first.
+independent_variables:=[t,x,y];</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">n:=nops(independent_variables):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">dependent_variables:=seq(u||i, i=1..m):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">odd_variables:=seq(q||i, i=1..m):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">lhs_variables:=seq(F0||i, i=1..m), seq(F1||i, i=1..m):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">psi_variables:=seq(pmo_psi||i, i=1..m), seq(p_psi||i, i=1..m):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">mpo:=m+1:</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">DGsetup(independent_variables, [dependent_variables, odd_variables, 
+lhs_variables, psi_variables], J, K):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">Volume_form:=1:</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">for var in independent_variables do
+   Volume_form:=evalDG(Volume_form &amp;wedge D||var):
+end do:</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># INPUT 5: F0_form1, ..., F0_formm are the evolution left-hand sides u_t - f.
+# Jet indices refer to the ordered independent_variables list above.
+F0_form1:= u1[1] - u1[2]^2 - u1[2,2,2] - u1[2,2,3];</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># The output must be zero before proceeding.
+# CHECK 1 (expect 0): number of evolution equations.
+`if`(assigned(F0_form||m) and not assigned(F0_form||mpo), 0, "WARNING: m does not match the number of equations");</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">for i from 1 to m do
+   F1_form||i:=VerticalExteriorDerivative(F0_form||i):
+end do:</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># INPUT 6: both blocks of the LEFT cosymmetry (psi^p, psi^(p-1)).
+# Replace odd q-variables by Cartan forms Cu, preserving their order.
+# Specify every component, including zero components.
+p_psi_form1:= 0;</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">pmo_psi_form1:= Cu1[2];</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># The output must be zero before proceeding.
+# CHECK 2 (expect 0): both left-cosymmetry blocks.
+`if`(assigned(pmo_psi_form||m) and assigned(p_psi_form||m) and
+   not assigned(pmo_psi_form||mpo) and not assigned(p_psi_form||mpo), 0, "WARNING: incorrect number of cosymmetry components");</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># Step 1: reconstruct the conservation law from the left characteristic.
+# The factor (-1)^p converts the tangent-system convention to Cartan forms.
+# The homotopy path must lie in the coordinate domain (Appendix B remark).
+psi_of_F:=
+evalDG(expand(
+   add(`if`(pmo_psi_form||i = 0, 0, 
+   pmo_psi_form||i &amp;wedge F1_form||i &amp;wedge Volume_form), i=1..m) + 
+   add(`if`(p_psi_form||i = 0, 0, 
+   p_psi_form||i &amp;wedge F0_form||i &amp;wedge Volume_form), i=1..m)
+)):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">omega_hat:=(-1)^p*HorizontalHomotopy(psi_of_F):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># The output must be zero before proceeding.
+# CHECK 3 (expect 0): reconstruct the conservation law.
+CheckZero(HorizontalExteriorDerivative((-1)^p*omega_hat) - psi_of_F);</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># INPUT 7: symmetry components phi01, ..., phi0m in internal coordinates.
+# Eliminate all t-derivatives using the evolution system before entering them.
+phi01:= x^2 - 2*x*y + 4*t^2*(u1[2]^2+u1[2,2,2]+u1[2,2,3]) + 4*t*(x-y)*u1[2];</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># The output must be zero before proceeding.
+# CHECK 4 (expect 0): number of symmetry components.
+`if`(assigned(phi0||m) and not assigned(phi0||mpo), 0, "WARNING: m does not match the number of symmetry components");</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">E_phi:=
+Prolong(
+   add(evalDG(phi0||i*D_u||i[]), i=1..m),
+K):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">Lie_omega_hat:=
+evalDG(
+   Hook(E_phi, VerticalExteriorDerivative(omega_hat)) + 
+   `if`(p=0, 0, VerticalExteriorDerivative(Hook(E_phi, omega_hat)))
+):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">E_q:=
+Prolong(
+   add(evalDG(q||i[]*D_u||i[]), i=1..m), 
+K):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">for i from 1 to m do
+   phi1||i:=LieDerivative(E_q, phi0||i):
+end do:</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">E_F:=
+Prolong(
+   add(evalDG(F0||i[]*D_u||i[] + F1||i[]*D_q||i[]), i=1..m), 
+K):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># Right-cosymmetry lower block: (-1)^(p-1)*psi^(p-1), as in Algorithm 1.
+lphi_F_psi_r:=add(LieDerivative(E_F, phi1||i)*(-1)^(p-1)*pmo_psi||i[], i=1..m) 
++ add(LieDerivative(E_F, phi0||i)*p_psi||i[], i=1..m):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># Step 2: integration by parts with independent auxiliary F and psi variables.
+ForIntegrationByParts_coeff:=simplify(
+   lphi_F_psi_r 
+   - add(F0||i[]*EulerLagrange(lphi_F_psi_r)[2*m+i], i=1..m)
+   - add(F1||i[]*EulerLagrange(lphi_F_psi_r)[3*m+i], i=1..m)
+):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">Replace_F_by_CF:=proc(expr)
+   local res, j, i, var;
+   res:= 0;
+   for j from 0 to 1 do
+      for i from 1 to m do
+         for var in indets(expr, specindex(F||j||i)) do
+            res:= res + diff(expr, var)*CF||j||i[op(var)];
+         end do;
+      end do;
+   end do;
+   return evalDG(res);
+end proc:</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">ForIntegrationByParts_coeff_form:= Replace_F_by_CF(ForIntegrationByParts_coeff):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">AF_CF:= HorizontalHomotopy(ForIntegrationByParts_coeff_form &amp;wedge Volume_form):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># The output must be zero before proceeding.
+# CHECK 5 (expect 0): integration by parts with Cartan forms.
+CheckZero(ForIntegrationByParts_coeff_form &amp;wedge Volume_form 
+- HorizontalExteriorDerivative(AF_CF));</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">Replace_CF_by_F_field:=
+Prolong(
+   add(evalDG(F0||i[]*D_F0||i[] + F1||i[]*D_F1||i[]), i=1..m), 
+K):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">AF_incomplete:= evalDG(-Hook(Replace_CF_by_F_field, AF_CF)):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># The output must be zero before proceeding.
+# CHECK 6 (expect 0): restore the auxiliary F variables.
+CheckZero(ForIntegrationByParts_coeff &amp;wedge Volume_form 
+- HorizontalExteriorDerivative(AF_incomplete));</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">Replace_q_by_Cu_F_by_F_form_psi_by_psi_form:=proc(expr)
+   local res, i_F, i_q, i_psi, var_q, var_F0, var_F1, var_pmo_psi, var_p_psi;
+   res:= 0;
+   for i_F from 1 to m do
+      for i_psi from 1 to m do
+         for var_F0 in indets(expr, specindex(F0||i_F)) do
+            for var_p_psi in indets(expr, specindex(p_psi||i_psi)) do
+               if diff(expr, var_F0, var_p_psi) &lt;&gt; 0 and 
+               p_psi_form||i_psi &lt;&gt; 0 then
+                  res:= res + diff(expr, var_F0, var_p_psi) 
+                  *TotalDiff(F0||_form||i_F, [op(var_F0)]) 
+                  &amp;wedge TotalDiff(p_psi_form||i_psi, [op(var_p_psi)]);
+               end if;
+            end do;
+         end do;
+         for var_F1 in indets(expr, specindex(F1||i_F)) do
+            for var_pmo_psi in indets(expr, specindex(pmo_psi||i_psi)) do
+               if diff(expr, var_F1, var_pmo_psi) &lt;&gt; 0 and 
+               pmo_psi_form||i_psi &lt;&gt; 0 then
+                  res:= res + diff(expr, var_F1, var_pmo_psi) 
+                  *TotalDiff(F1||_form||i_F, [op(var_F1)]) 
+                  &amp;wedge TotalDiff(pmo_psi_form||i_psi, [op(var_pmo_psi)]);
+               end if;
+            end do;
+         end do;
+         for i_q from 1 to m do
+            for var_F0 in indets(expr, specindex(F0||i_F)) do
+               for var_q in indets(expr, specindex(q||i_q)) do
+                  for var_pmo_psi in indets(expr, specindex(pmo_psi||i_psi)) do
+                     if diff(expr, var_F0, var_q, var_pmo_psi) &lt;&gt; 0 and 
+                     pmo_psi_form||i_psi &lt;&gt; 0 then
+                        res:= res + diff(expr, var_F0, var_q, var_pmo_psi) 
+                        *TotalDiff(F0||_form||i_F, [op(var_F0)])
+                        &amp;wedge Cu||i_q[op(var_q)] 
+                        &amp;wedge TotalDiff(pmo_psi_form||i_psi,[op(var_pmo_psi)]);
+                     end if;
+                  end do;
+               end do;
+            end do;
+         end do;
+      end do;
+   end do;
+   return evalDG(res);
+end proc:</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; ">AF:= add(
+   Replace_q_by_Cu_F_by_F_form_psi_by_psi_form(op([1,2,i,2], AF_incomplete)) 
+   &amp;wedge _DG([["biform",J,[n-1, 0]],[[op([1,2,i,1],AF_incomplete),1]]]), 
+   i=1..nops(op([1,2], AF_incomplete))
+):</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># Step 0: this closedness identity checks invariance, after reconstruction.
+# The output must be zero before proceeding to the final homotopy.
+# CHECK 7 (expect 0): invariance before the final homotopy.
+CheckZero(HorizontalExteriorDerivative(Lie_omega_hat - AF));</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># Step 3: compute the potential; its restriction to E_X gives the reduction.
+vartheta_hat:=HorizontalHomotopy(Lie_omega_hat - AF);</Text-field></Input></Group><Group><Input><Text-field style="Maple Input" layout="Normal" prompt="&gt; "># The output must be zero before proceeding.
+# CHECK 8 (expect 0): reconstruct the final potential.
+CheckZero(HorizontalExteriorDerivative(vartheta_hat) - (Lie_omega_hat - AF));</Text-field></Input></Group></Worksheet>
